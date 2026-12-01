@@ -130,5 +130,34 @@ namespace AuthApi.Controllers
 
             return Ok(new { message = "Sikeres törlés!" });
         }
+
+        [HttpPost("login")]
+
+        public async Task<ActionResult> Login([FromBody]LoginUserDto loginUserDto)
+        {
+            try
+            {
+                var user = await _context.Users.Include(u => u.Roles).SingleOrDefaultAsync(u => u.Email == loginUserDto.Email);
+
+                if (user is null)
+                {
+                    return StatusCode(404, new { message = "Nincs találat!" });
+                }
+
+                var isValid = _passwordHasher.Verify(loginUserDto.Password!, user.Password!, user.Salt!);
+
+                if (isValid)
+                {
+                    return StatusCode(200, new { message = "Sikeres belépés" });
+                }
+
+                return StatusCode(401, new { message = "Hibás e-mail cím vagy jelszó" });
+            }
+
+            catch (Exception ex)
+            {
+                return StatusCode(400, new {message =  ex.Message});
+            }
+        }
     }
 }
