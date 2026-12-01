@@ -1,0 +1,304 @@
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\appsettings.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\AuthApi.staticwebassets.endpoints.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\AuthApi.exe
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\AuthApi.deps.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\AuthApi.runtimeconfig.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\AuthApi.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\AuthApi.pdb
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Scalar.AspNetCore.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.csproj.AssemblyReference.cache
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.AssemblyInfoInputs.cache
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.AssemblyInfo.cs
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.csproj.CoreCompileInputs.cache
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\scopedcss\bundle\AuthApi.styles.css
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.csproj.Up2Date
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\refint\AuthApi.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.pdb
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\AuthApi.genruntimeconfig.cache
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\obj\Debug\net9.0\ref\AuthApi.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Google.Protobuf.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Humanizer.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\MySql.Data.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ZstdSharp.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\KissGyA\source\repos\WebShop\AuthApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.csproj.AssemblyReference.cache
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.AssemblyInfoInputs.cache
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.AssemblyInfo.cs
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.csproj.CoreCompileInputs.cache
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.MvcApplicationPartsAssemblyInfo.cs
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.MvcApplicationPartsAssemblyInfo.cache
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\refint\AuthApi.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.pdb
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\appsettings.Development.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\appsettings.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\AuthApi.staticwebassets.endpoints.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\AuthApi.exe
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\AuthApi.deps.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\AuthApi.runtimeconfig.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\AuthApi.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\AuthApi.pdb
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Google.Protobuf.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Humanizer.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\MySql.Data.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Scalar.AspNetCore.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.CodeDom.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Text.Json.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ZstdSharp.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\scopedcss\bundle\AuthApi.styles.css
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\staticwebassets.build.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\staticwebassets.development.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\swae.build.ex.cache
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.csproj.Up2Date
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.genruntimeconfig.cache
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\ref\AuthApi.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.sourcelink.json
