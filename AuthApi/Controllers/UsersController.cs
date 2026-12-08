@@ -1,26 +1,32 @@
 ﻿using AuthApi.Models;
 using AuthApi.Models.DTOs;
 using AuthApi.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Org.BouncyCastle.Crypto.Parameters;
 
 namespace AuthApi.Controllers
 {
     [Route("users")]
     [ApiController]
+    
     public class UsersController : ControllerBase
     {
         private readonly AuthuserContext _context;
         private readonly PasswordHasher _passwordHasher;
+        private readonly GenerateToken _generateToken;
 
-        public UsersController(AuthuserContext context, PasswordHasher passwordHasher)
+        public UsersController(AuthuserContext context, PasswordHasher passwordHasher, GenerateToken generateToken)
         {
             _context = context;
             _passwordHasher = passwordHasher;
+            _generateToken = generateToken;
         }
 
         // Összes user lekérdezése (jelszó nélkül, szerepkörökkel)
-        [HttpGet]
+        [Authorize(Roles ="admin")]
+        [HttpGet("all")]
         public async Task<IActionResult> GetAllUsers()
         {
             var users = await _context.Users
@@ -148,7 +154,8 @@ namespace AuthApi.Controllers
 
                 if (isValid)
                 {
-                    return StatusCode(200, new { message = "Sikeres belépés" });
+                    var newToken = _generateToken.Token(user.Id, user.Email!, user.Roles);
+                    return StatusCode(200, new { message = "Sikeres belépés", token = newToken });
                 }
 
                 return StatusCode(401, new { message = "Hibás e-mail cím vagy jelszó" });

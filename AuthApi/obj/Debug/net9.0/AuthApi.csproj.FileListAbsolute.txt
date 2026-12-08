@@ -302,3 +302,12 @@ D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\Auth
 D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.genruntimeconfig.cache
 D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\ref\AuthApi.dll
 D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\obj\Debug\net9.0\AuthApi.sourcelink.json
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.Bcl.Cryptography.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\_CUCCOK\KKSZKI\_AGAZATI VIZSGA UTÁN\Backend\Homework1117\UserRoles-main\AuthApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
